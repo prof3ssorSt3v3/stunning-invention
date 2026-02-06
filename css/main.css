@@ -23,3 +23,8 @@ pre,
 code {
   font-family: var(--ff-mono);
 }
+header,
+main,
+footer {
+  padding: 1rem 2rem;
+}
